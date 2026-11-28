@@ -42,7 +42,7 @@ Na Sprint 3 de Front End, a solução já apresentava três blocos centrais: cad
 1. Print da tela de cadastro técnico.
 2. Print do dashboard com telemetria/série temporal.
 3. Print do painel de alertas e estados.
-4. Print ou vídeo da jornada completa.
+4. Prints da jornada completa.
 5. Link do commit ou pasta do repositório contendo a entrega de Front End.
 
 ## Diferenciais e resultados
@@ -106,6 +106,5 @@ O front-end da Forzy encerra a Sprint 4 com a evolução documentada em relaçã
 ## Evidências e links
 
 - Repositório: https://github.com/HenryABrowne/challenge-forzy-front-end-sprint4
-- Protótipo/vídeo: inserir link do grupo
 - Prints finais: inserir em `docs/evidencias/`
 
