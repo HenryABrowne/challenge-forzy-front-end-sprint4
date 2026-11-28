@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Challenge Forzy · Documentação final</title>
+  <meta name="description" content="Documentação final das Sprints de Front End do Challenge Forzy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="Challenge Forzy, início">
+        <span class="brand-mark">FZ</span><span>Forzy · Front End</span>
+      </a>
+      <div class="sidebar-label">SPRINTS DE FRONT END</div>
+      <nav class="nav" aria-label="Seções da documentação">
+        <a class="nav-link is-active" href="#visao-geral"><span>01</span>Visão geral</a>
+        <a class="nav-link" href="#evolucao"><span>02</span>Evolução desde a Sprint 3</a>
+        <a class="nav-link" href="#diferenciais"><span>03</span>Diferenciais e resultados</a>
+        <a class="nav-link" href="#pendencias"><span>04</span>Pendências e próximos passos</a>
+        <a class="nav-link" href="#arquitetura"><span>05</span>Ir além</a>
+        <a class="nav-link" href="#conclusao"><span>06</span>Conclusão</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="status-dot"></div>
+        <div><strong>Sprint 4</strong><small>Documentação final do front-end</small></div>
+      </div>
+    </aside>
+
+    <main id="top" class="main-content">
+      <header class="topbar">
+        <span class="eyebrow">FRONT END &amp; MOBILE DEVELOPMENT / 2026.2</span>
+        <a class="repo-link" href="#links">Inserir repositório <span>↗</span></a>
+      </header>
+
+      <section id="visao-geral" class="hero section-pad">
+        <div class="hero-copy">
+          <div class="kicker"><span class="pulse"></span> CHALLENGE FORZY · ENTREGA FINAL</div>
+          <h1>Do sinal ao<br><em>próximo passo.</em></h1>
+          <p class="hero-lead">A evolução das Sprints de Front End da Forzy em uma documentação objetiva: como o cadastro, os dashboards, a telemetria e os alertas foram organizados em uma experiência operacional rastreável.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#evolucao">Explorar a evolução <span>↓</span></a>
+            <a class="button button-ghost" href="README.md">Ler em Markdown <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Diagrama visual do fluxo da solução">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-core"><span class="core-label">ATIVO</span><strong>AT-042</strong><small>Operação monitorada</small></div>
+          <div class="art-node node-top"><span class="node-icon">⌁</span><small>dashboard</small><strong>telemetria</strong></div>
+          <div class="art-node node-right"><span class="node-icon alert-icon">!</span><small>alerta detectado</small><strong>temperatura alta</strong></div>
+          <div class="art-node node-bottom"><span class="node-icon check-icon">✓</span><small>ação registrada</small><strong>em análise</strong></div>
+        </div>
+      </section>
+
+      <section class="metrics section-pad compact-pad" aria-label="Resumo do projeto">
+        <div class="metric"><strong>03</strong><span>sprints de evolução</span></div>
+        <div class="metric"><strong>04</strong><span>camadas da jornada</span></div>
+        <div class="metric"><strong>01</strong><span>fonte de verdade operacional</span></div>
+        <div class="metric metric-accent"><strong>↗</strong><span>documentação rastreável</span></div>
+      </section>
+
+      <section id="evolucao" class="section-pad section-border">
+        <div class="section-heading"><div><span class="section-index">02 / PONTO DE PARTIDA</span><h2>Evolução desde a Sprint 3</h2></div><p>A Sprint 3 entregava o painel de alertas e estados. A Sprint 4 documenta a evolução das Sprints de Front End da Forzy e organiza suas evidências.</p></div>
+        <div class="compare-grid">
+          <article class="compare-card before"><div class="card-top"><span class="tag tag-muted">SPRINT 3</span><span class="card-state">base entregue</span></div><h3>Operar olhando para os dados</h3><p>O front-end reunia cadastro técnico, dashboards com telemetria e séries temporais, além do painel de alertas e estados.</p><div class="mock-screen"><div class="mock-header"><span></span><span></span><span></span></div><div class="mock-lines"><i></i><i></i><i></i><i></i></div><div class="mock-chart"></div></div><ul class="evidence-list"><li>Ativo identificado</li><li>Telemetria visualizada</li><li>Alertas disponíveis</li></ul></article>
+          <div class="compare-arrow">→</div>
+          <article class="compare-card after"><div class="card-top"><span class="tag tag-green">SPRINT 4</span><span class="card-state">documentação final</span></div><h3>Operar entendendo o próximo passo</h3><p>A jornada do front-end fica consolidada: monitorar o ativo, interpretar o alerta, consultar o estado e registrar a ação.</p><div class="mock-screen final-screen"><div class="mock-header"><span></span><span></span><span></span></div><div class="final-row"><b>ALERTA</b><span>Condição de atenção</span><em>ATIVO</em></div><div class="final-row"><b>AÇÃO</b><span>Inspecionar ativo</span><em class="resolved">REGISTRADA</em></div><div class="final-row"><b>TRACE</b><span>ativo · agora</span><em>✓</em></div></div><ul class="evidence-list"><li>Jornada monitorar → agir</li><li>Rastreabilidade de estado</li><li>Próximos passos do front-end</li></ul></article>
+        </div>
+        <div class="timeline"><div class="timeline-item"><span>S1</span><strong>Cadastro</strong><small>identidade técnica do ativo</small></div><div class="timeline-line"></div><div class="timeline-item"><span>S2</span><strong>Dashboard</strong><small>telemetria e séries temporais</small></div><div class="timeline-line"></div><div class="timeline-item"><span>S3</span><strong>Alertas</strong><small>estados e apoio à decisão</small></div><div class="timeline-line active"></div><div class="timeline-item current"><span>S4</span><strong>Documentação</strong><small>evidências e próximos passos</small></div></div>
+      </section>
+
+      <section id="diferenciais" class="section-pad section-border">
+        <div class="section-heading"><div><span class="section-index">03 / O QUE ENTREGAMOS</span><h2>Diferenciais e resultados</h2></div><p>O valor do front-end aparece na conexão entre informação técnica e decisão humana.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card feature-wide"><div class="feature-number">01</div><div><h3>Jornada operacional contínua</h3><p>O usuário começa no ativo, acompanha seus sinais, recebe um alerta contextualizado e encontra uma ação sugerida. O front-end reduz a troca entre telas ao manter o contexto no mesmo fluxo.</p><div class="journey"><div><b>01</b><span>Monitorar</span><small>ativo e série temporal</small></div><i>→</i><div><b>02</b><span>Receber</span><small>alerta semântico</small></div><i>→</i><div><b>03</b><span>Agir</span><small>decisão registrada</small></div></div></div></article>
+          <article class="feature-card"><div class="feature-number">02</div><h3>Cores que explicam</h3><p>Verde, âmbar e vermelho representam estados operacionais, não decoração. A cor é acompanhada por texto e ícone para manter a leitura acessível.</p><div class="semantic-legend"><span><i class="dot green"></i> normal</span><span><i class="dot amber"></i> atenção</span><span><i class="dot red"></i> crítico</span></div></article>
+          <article class="feature-card"><div class="feature-number">03</div><h3>Componentização</h3><p>Cards de ativo, indicadores, gráficos, alertas e estados podem evoluir sem reescrever a jornada inteira. A separação facilita manutenção e testes.</p><div class="component-stack"><span>AssetCard</span><span>TelemetryChart</span><span>AlertPanel</span><span>DecisionLog</span></div></article>
+          <article class="feature-card feature-wide dark-card"><div class="feature-number">04</div><div><h3>Base para evolução do front-end</h3><p>A separação entre componentes, estados e origem dos dados facilita a próxima etapa: conectar a interface a uma API, tratar erros e preservar o contexto de cada alerta.</p><div class="code-line"><span>ui.state</span><b>asset=ativo</b><b>status=atenção</b><em>evidência</em></div></div></article>
+        </div>
+        <div class="results-band"><div><span class="section-index">RESULTADO OBSERVADO</span><h3>Uma decisão com contexto é mais útil que um alerta isolado.</h3></div><p>A solução atende ao Challenge Forzy ao aproximar monitoramento e ação: o operador identifica o ativo, entende a condição e consegue encaminhar a próxima etapa com menos ambiguidade.</p></div>
+      </section>
+
+      <section id="pendencias" class="section-pad section-border">
+        <div class="section-heading"><div><span class="section-index">04 / TRANSPARÊNCIA</span><h2>Pendências e melhorias futuras</h2></div><p>Limites claros tornam a próxima entrega mais viável e evitam prometer o que ainda não foi validado.</p></div>
+        <div class="priority-list">
+          <div class="priority-row"><span class="priority high">P1</span><div><h3>API REST e persistência real</h3><p>Separar o front-end do serviço de dados para consumir ativos, séries e alertas via HTTP.</p></div><span class="reason">dependência de back-end</span><span class="next">FastAPI + contratos</span></div>
+          <div class="priority-row"><span class="priority high">P1</span><div><h3>Tratamento de erro e estados de carregamento</h3><p>Exibir feedback para indisponibilidade, dados atrasados e respostas incompletas.</p></div><span class="reason">prazo de sprint</span><span class="next">skeleton + retry</span></div>
+          <div class="priority-row"><span class="priority medium">P2</span><div><h3>Autenticação e perfis</h3><p>Restringir ativos e ações por usuário, equipe ou papel operacional.</p></div><span class="reason">decisão de escopo</span><span class="next">API Key / SSO</span></div>
+          <div class="priority-row"><span class="priority medium">P2</span><div><h3>Observabilidade e testes</h3><p>Adicionar trace_id, logs de interação, testes de componentes e validação de acessibilidade.</p></div><span class="reason">complexidade incremental</span><span class="next">telemetria do front</span></div>
+        </div>
+        <div class="evidence-note"><span>◌</span><div><strong>Para fechar a evidência</strong><p>Substitua os blocos de print pelo screenshot do protótipo final e adicione o link do vídeo de apresentação. A documentação já reserva o lugar e o contexto de cada evidência.</p></div></div>
+      </section>
+
+      <section id="arquitetura" class="section-pad section-border">
+        <div class="section-heading"><div><span class="section-index">05 / IR ALÉM</span><h2>Arquitetura de produção</h2></div><p>Uma evolução factível, em etapas, sem descartar o front-end construído.</p></div>
+        <div class="architecture"><div class="arch-column"><span class="arch-label">INTERFACE</span><div class="arch-box blue"><b>Front-end Forzy</b><small>componentes + estados + acessibilidade</small></div><div class="arch-arrow">↓ HTTPS / JSON</div></div><div class="arch-column"><span class="arch-label">INTEGRAÇÃO</span><div class="arch-box purple"><b>API REST</b><small>ativos · telemetria · alertas · decisões</small></div><div class="arch-arrow">↓ dados</div></div><div class="arch-column"><span class="arch-label">EXPERIÊNCIA</span><div class="arch-box green"><b>Feedback visual</b><small>loading · erro · vazio · sucesso</small></div></div></div>
+        <div class="endpoint-grid"><div><code>GET /assets/:id</code><span>carrega cadastro técnico</span></div><div><code>GET /assets/:id/telemetry</code><span>consulta série temporal</span></div><div><code>GET /alerts?status=open</code><span>filtra alertas ativos</span></div><div><code>POST /decisions</code><span>registra ação do operador</span></div></div>
+      </section>
+
+      <section id="conclusao" class="closing section-pad">
+        <div class="closing-mark">FZ</div><span class="section-index">06 / CONCLUSÃO</span><h2>O projeto saiu do dado<br>e chegou à decisão.</h2><p>A solução fecha a Sprint 4 com uma visão clara do que foi construído, do que ainda precisa de validação e do caminho de produção. A entrega final não adiciona uma tela: dá rastreabilidade à evolução da solução.</p><div class="author-block"><div><span>DISCIPLINA</span><strong>Front End &amp; Mobile Development</strong></div><div><span>PROJETO</span><strong>Challenge Forzy</strong></div><div><span>GRUPO / RMS</span><strong>Davi Gravina · Henry Andrade Browne · Luis Filipe Chaves · Luiz Felipe dos Santos Tragi · Marcelo Roberto Maso Junior</strong><small>RMs: 565619 · 562089 · 564706 · 565009 · 562163</small></div></div>
+      </section>
+      <footer class="footer section-pad"><span>Challenge Forzy / Sprint 4 / 2026.2</span><span>Documentação final do projeto</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
