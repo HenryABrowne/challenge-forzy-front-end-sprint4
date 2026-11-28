@@ -1,0 +1,2 @@
+.evidence-gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px}.evidence-gallery figure{margin:0;background:#f5f8f4;border:1px solid #dce4dc;border-radius:16px;overflow:hidden}.evidence-gallery img{display:block;width:100%;height:auto}.evidence-gallery figcaption{padding:13px 16px;color:#304a36;font:13px 'DM Mono',monospace}@media(max-width:700px){.evidence-gallery{grid-template-columns:1fr}}
+
