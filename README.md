@@ -13,10 +13,9 @@ Documentação final e arquivos desenvolvidos nas Sprints de Front End do Challe
 ## Conteúdo
 
 - `front-end/`: telas e código do front-end.
-- `docs/`: documentação final, roteiro e protótipo navegável da Sprint 4.
-- `media/`: vídeo de apresentação com telas e legendas.
+- `docs/`: documentação final da Sprint 4.
 
 ## Como visualizar
 
-Abra `front-end/index.html` ou `docs/index.html` no navegador. O vídeo final está em `media/challenge-forzy-sprint4-video-legendado.mp4`.
+Abra `front-end/index.html` ou `docs/index.html` no navegador.
 
