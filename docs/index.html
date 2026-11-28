@@ -94,12 +94,22 @@
           <div class="priority-row"><span class="priority medium">P2</span><div><h3>Autenticação e perfis</h3><p>Restringir ativos e ações por usuário, equipe ou papel operacional.</p></div><span class="reason">decisão de escopo</span><span class="next">API Key / SSO</span></div>
           <div class="priority-row"><span class="priority medium">P2</span><div><h3>Observabilidade e testes</h3><p>Adicionar trace_id, logs de interação, testes de componentes e validação de acessibilidade.</p></div><span class="reason">complexidade incremental</span><span class="next">telemetria do front</span></div>
         </div>
-        <div class="evidence-note"><span>◌</span><div><strong>Para fechar a evidência</strong><p>Substitua os blocos de print pelos screenshots do protótipo final. A documentação já reserva o lugar e o contexto de cada evidência.</p></div></div>
+        <div class="evidence-note"><span>✓</span><div><strong>Evidências previstas no enunciado</strong><p>Esta entrega utiliza diagramas e trechos reais de código para sustentar a evolução. O vídeo é opcional e não é necessário para a documentação final.</p></div></div>
       </section>
 
       <section id="evidencias" class="section-pad section-border">
         <div class="section-heading"><div><span class="section-index">05 / EVIDÊNCIAS</span><h2>Comparativos visuais</h2></div><p>Diagramas específicos do projeto sustentam o ponto de partida, a Sprint 3 e a jornada consolidada da Sprint 4.</p></div>
         <div class="evidence-gallery"><figure><img src="evidencias/01-cadastro-tecnico.svg" alt="Diagrama do cadastro técnico do ativo"><figcaption>Cadastro técnico · ponto de partida</figcaption></figure><figure><img src="evidencias/02-dashboard-telemetria.svg" alt="Diagrama do dashboard de telemetria"><figcaption>Dashboard · telemetria e série temporal</figcaption></figure><figure><img src="evidencias/03-alertas-estados.svg" alt="Diagrama do painel de alertas e estados"><figcaption>Alertas e estados · Sprint 3</figcaption></figure><figure><img src="evidencias/04-jornada-final.svg" alt="Diagrama da jornada final"><figcaption>Jornada final · Sprint 4</figcaption></figure></div>
+        <div class="code-evidence"><div><span class="section-index">EVIDÊNCIA DE CÓDIGO</span><h3>Navegação rastreável</h3><p>Este trecho real de <code>script.js</code> identifica a seção visível e atualiza o item ativo do menu.</p></div><pre><code>const observer = new IntersectionObserver(entries =&gt; {
+  entries.forEach(entry =&gt; {
+    if (entry.isIntersecting) {
+      links.forEach(link =&gt; link.classList.toggle(
+        'is-active',
+        link.getAttribute('href') === `#${entry.target.id}`
+      ));
+    }
+  });
+});</code></pre></div>
       </section>
 
       <section id="arquitetura" class="section-pad section-border">
