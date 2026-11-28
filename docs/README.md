@@ -47,6 +47,40 @@ Na Sprint 3 de Front End, a solução já apresentava três blocos centrais: cad
 
 A entrega utiliza diagramas visuais e trecho de código como evidências, conforme permitido pelo enunciado. O vídeo não é necessário para esta versão.
 
+### Trechos de código como evidência
+
+O trecho abaixo, em [`script.js`](script.js), mostra como a documentação destaca no menu a seção que está visível. Isso comprova a navegação por seções e a preocupação com a experiência do usuário:
+
+```js
+const links = [...document.querySelectorAll('.nav-link')];
+const sections = links
+  .map(link => document.querySelector(link.getAttribute('href')))
+  .filter(Boolean);
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      links.forEach(link => link.classList.toggle(
+        'is-active',
+        link.getAttribute('href') === `#${entry.target.id}`
+      ));
+    }
+  });
+});
+```
+
+O arquivo [`styles.css`](styles.css) também evidencia a organização visual por tokens de cor, incluindo a cor semântica usada para representar estados normais, atenção e criticidade:
+
+```css
+:root {
+  --green: #1f9a62;
+  --amber: #d79335;
+  --red: #da5c58;
+}
+```
+
+Esses trechos são partes reais do front-end entregue, e não pseudocódigo.
+
 ## Diferenciais e resultados
 
 ### Diferenciais técnicos
