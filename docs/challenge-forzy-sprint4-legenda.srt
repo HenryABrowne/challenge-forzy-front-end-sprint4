@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:07,000
+Nesta Sprint 4, apresentamos a documentação final da evolução do Front End da Forzy.
+
+2
+00:00:07,000 --> 00:00:14,000
+Aqui mostramos como a solução evoluiu desde a Sprint 3, organizando o ponto de partida e a entrega final.
+
+3
+00:00:14,000 --> 00:00:21,000
+Também apresentamos os diferenciais do front-end: jornada do usuário, cores semânticas, componentização e rastreabilidade.
+
+4
+00:00:21,000 --> 00:00:28,000
+As pendências aparecem com prioridade, justificativa e próximos passos viáveis para a evolução da interface.
+
+5
+00:00:28,000 --> 00:00:35,000
+Na seção Ir Além, mostramos como o front-end pode evoluir para consumir uma API REST mantendo seus componentes e estados.
+
+6
+00:00:35,000 --> 00:00:42,000
+Por fim, reunimos a conclusão, a autoria do grupo e as evidências que devem acompanhar a entrega final.
+
