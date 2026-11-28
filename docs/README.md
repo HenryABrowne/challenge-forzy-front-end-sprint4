@@ -45,6 +45,8 @@ Na Sprint 3 de Front End, a solução já apresentava três blocos centrais: cad
 4. [Jornada consolidada](evidencias/04-jornada-final.svg) — evolução final da Sprint 4.
 5. Código do front-end em [`front-end/`](../front-end/) e commits do repositório.
 
+A entrega utiliza diagramas visuais e trecho de código como evidências, conforme permitido pelo enunciado. O vídeo não é necessário para esta versão.
+
 ## Diferenciais e resultados
 
 ### Diferenciais técnicos
@@ -106,6 +108,6 @@ O front-end da Forzy encerra a Sprint 4 com a evolução documentada em relaçã
 ## Evidências e links
 
 - Repositório: https://github.com/HenryABrowne/challenge-forzy-front-end-sprint4
-- Evidências visuais: [`docs/evidencias/`](evidencias/)
+- Evidências visuais e código: [`docs/evidencias/`](evidencias/)
 - Código de navegação: [`script.js`](script.js)
 
