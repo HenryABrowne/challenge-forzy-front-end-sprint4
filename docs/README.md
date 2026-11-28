@@ -37,13 +37,13 @@ Na Sprint 3 de Front End, a solução já apresentava três blocos centrais: cad
 | Qualidade | Funcionamento demonstrável | Pendências, riscos, evidências e próximos passos priorizados |
 | Rastreabilidade | Estado visual do alerta | Proposta de decisão registrada com ativo, horário e `trace_id` |
 
-### Evidências a anexar antes da entrega
+### Evidências da evolução
 
-1. Print da tela de cadastro técnico.
-2. Print do dashboard com telemetria/série temporal.
-3. Print do painel de alertas e estados.
-4. Prints da jornada completa.
-5. Link do commit ou pasta do repositório contendo a entrega de Front End.
+1. [Cadastro técnico do ativo](evidencias/01-cadastro-tecnico.svg) — ponto de partida.
+2. [Dashboard de telemetria](evidencias/02-dashboard-telemetria.svg) — indicadores e série temporal.
+3. [Alertas e estados](evidencias/03-alertas-estados.svg) — apoio à decisão na Sprint 3.
+4. [Jornada consolidada](evidencias/04-jornada-final.svg) — evolução final da Sprint 4.
+5. Código do front-end em [`front-end/`](../front-end/) e commits do repositório.
 
 ## Diferenciais e resultados
 
@@ -52,7 +52,7 @@ Na Sprint 3 de Front End, a solução já apresentava três blocos centrais: cad
 - Componentização de cards de ativo, indicadores, gráficos, alertas e registro de decisão.
 - Desacoplamento progressivo: a interface pode trocar a origem mockada por API REST sem alterar a jornada visual.
 - Cores semânticas acompanhadas de texto e ícone: verde para normal, âmbar para atenção e vermelho para crítico.
-- Rastreabilidade planejada por ativo, horário, estado e `trace_id`.
+- Rastreabilidade representada na interface por ativo, horário, estado e identificador de contexto; a persistência do `trace_id` fica como melhoria de integração.
 - Preparação para exibir contexto e feedback sem ocultar a origem do alerta.
 
 ### Jornada do usuário
@@ -101,10 +101,11 @@ Plano de migração:
 
 ## Conclusão
 
-O front-end da Forzy encerra a Sprint 4 com a evolução documentada em relação à Sprint 3. O principal resultado é organizar a jornada completa do operador: identificar o ativo, acompanhar seus sinais, interpretar um alerta e registrar uma ação. Permanecem como próximos passos a integração com API, tratamento de erros, autenticação e testes de acessibilidade. A conclusão deve ser revisada e complementada pelo grupo com as evidências reais da apresentação final.
+O front-end da Forzy encerra a Sprint 4 com a evolução documentada em relação à Sprint 3. O principal resultado é organizar a jornada completa do operador: identificar o ativo, acompanhar seus sinais, interpretar um alerta e registrar uma ação. As evidências visuais e o código desta pasta sustentam a comparação. Permanecem como próximos passos a integração com API, tratamento de erros, autenticação e testes de acessibilidade.
 
 ## Evidências e links
 
 - Repositório: https://github.com/HenryABrowne/challenge-forzy-front-end-sprint4
-- Prints finais: inserir em `docs/evidencias/`
+- Evidências visuais: [`docs/evidencias/`](evidencias/)
+- Código de navegação: [`script.js`](script.js)
 
