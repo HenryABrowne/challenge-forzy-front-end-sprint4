@@ -16,6 +16,8 @@ Documentação final e arquivos desenvolvidos nas Sprints de Front End do Challe
 - `docs/`: documentação final da Sprint 4.
 - `docs/evidencias/`: diagramas de cadastro, telemetria, alertas e jornada final.
 
+A entrega utiliza diagramas e trechos de código como evidências visuais e técnicas; não depende de vídeo.
+
 ## Como visualizar
 
 Abra `front-end/index.html` ou `docs/index.html` no navegador.
